@@ -1,0 +1,17 @@
+{
+  "generated_at_utc": "2026-03-08T22:37:20.087887+00:00",
+  "datasets": [
+    {
+      "file": "train.csv",
+      "rows": 2781,
+      "columns": 16,
+      "sha256": "4cef5d846de4afe1a1cf007ee5a44ed0b192cc08fa92aa4e96df4421983813b1"
+    },
+    {
+      "file": "test.csv",
+      "rows": 696,
+      "columns": 15,
+      "sha256": "59661a648ff8a7654ba365db6afecbfdfed965fda488c9261256942f330c0d92"
+    }
+  ]
+}
